@@ -1,0 +1,11 @@
+{
+  "sablon_yolu": "ornek_sablon.png",
+  "font_yolu": "C:/Windows/Fonts/segoescb.ttf",
+  "on_ek": "SN. ",
+  "font_orani": 0.048,
+  "y_orani": 0.49,
+  "yazi_rengi": [20, 20, 20],
+  "gonderen_adi": "Etkinlik Organizasyon Ekibi",
+  "mail_konusu": "Etkinlik Katılım Sertifikanız",
+  "mail_icerigi": "Merhaba {ad_soyad},\n\nEtkinliğimize katılımınız ve değerli katkılarınız için teşekkür ederiz. Katılım sertifikanız ekte yer almaktadır.\n\nGelecek etkinliklerimizde yeniden bir araya gelmek dileğiyle, iyi çalışmalar dileriz.\n\nSaygılarımızla,\nOrganizasyon Ekibi"
+}
